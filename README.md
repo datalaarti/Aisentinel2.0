@@ -1620,7 +1620,7 @@ Improve
 
 # 👩‍💻 Author
 
-**Bhavna Datal**
+**Arti Datal**
 
 B.Tech — Artificial Intelligence & Data Science
 
